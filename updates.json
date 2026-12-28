@@ -1,9 +1,9 @@
 {
   "pi-zero-2w": {
     "name": "Raspberry Pi Zero 2 W",
-    "neuigkeiten": "### Behoben\n\n- Beim Bearbeiten einer Runde ist „Zahl tippen“ nicht mehr bei anderen Mitspielern vorausgewählt.\n- Aus Versehen auf „Zahl tippen“ gekommen? Solange du die Punkte nicht änderst, bleiben die gewählten Karten erhalten.\n- „Zahl tippen“ in der Rundeneingabe zeigt jetzt bei jedem Spieler sofort den Ziffernblock statt der Buchstaben.\n- Wer schnell zum nächsten Spieler wechselt und gleich weitertippt, gibt die Zahl nicht mehr beim vorigen ein.\n- Ein kurzer Blick auf „Karten antippen“ setzt eine schon eingetragene Zahl nicht mehr auf 0.",
-    "paket": "https://github.com/Simonk112/zettelfrei-tafel-updates/releases/download/v0.4.1/zettelfrei-tafel-pi-zero-2w-0.4.1.tar.gz",
-    "sha256": "11bd0bfad353d2479776bfcf84df251e98688e1e066153c337ab95a4eab049e2",
-    "version": "0.4.1"
+    "neuigkeiten": "### Behoben\n\n- Die Tafel verbindet sich wieder von selbst mit deinem WLAN, auch wenn der Router die Anmeldung einmal abgebrochen hat.\n- Ein gerade eingerichtetes WLAN bleibt gespeichert, auch wenn gleich danach der Stecker gezogen wird.",
+    "paket": "https://github.com/Simonk112/zettelfrei-tafel-updates/releases/download/v0.4.2/zettelfrei-tafel-pi-zero-2w-0.4.2.tar.gz",
+    "sha256": "85eeb13e9063ec6c26d00b4263f02f1d8ad9a1baf52cad032487c383e7a889fb",
+    "version": "0.4.2"
   }
 }
