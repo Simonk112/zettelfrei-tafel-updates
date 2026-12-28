@@ -1,9 +1,9 @@
 {
   "pi-zero-2w": {
     "name": "Raspberry Pi Zero 2 W",
-    "neuigkeiten": "### Verbessert\n\n- Aufgeräumt unter der Haube: Die Tafel bringt nur noch mit, was sie selbst braucht.\n- Updates werden jetzt gezielt für die Bauart deiner Tafel bereitgestellt.\n- Unter ⚙ → Gerät → Info steht, welcher Controller in der Tafel steckt.\n\nAn der Bedienung ändert sich nichts.",
-    "paket": "https://github.com/Simonk112/zettelfrei-tafel-updates/releases/download/v0.4.0/zettelfrei-tafel-pi-zero-2w-0.4.0.tar.gz",
-    "sha256": "413e142943d2197386d25ec7bc6c5669b7913b2ca3316e52f52400aaa14f902a",
-    "version": "0.4.0"
+    "neuigkeiten": "### Behoben\n\n- Beim Bearbeiten einer Runde ist „Zahl tippen“ nicht mehr bei anderen Mitspielern vorausgewählt.\n- Aus Versehen auf „Zahl tippen“ gekommen? Solange du die Punkte nicht änderst, bleiben die gewählten Karten erhalten.\n- „Zahl tippen“ in der Rundeneingabe zeigt jetzt bei jedem Spieler sofort den Ziffernblock statt der Buchstaben.\n- Wer schnell zum nächsten Spieler wechselt und gleich weitertippt, gibt die Zahl nicht mehr beim vorigen ein.\n- Ein kurzer Blick auf „Karten antippen“ setzt eine schon eingetragene Zahl nicht mehr auf 0.",
+    "paket": "https://github.com/Simonk112/zettelfrei-tafel-updates/releases/download/v0.4.1/zettelfrei-tafel-pi-zero-2w-0.4.1.tar.gz",
+    "sha256": "11bd0bfad353d2479776bfcf84df251e98688e1e066153c337ab95a4eab049e2",
+    "version": "0.4.1"
   }
 }
