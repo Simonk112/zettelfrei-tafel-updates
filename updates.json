@@ -1,9 +1,9 @@
 {
   "pi-zero-2w": {
     "name": "Raspberry Pi Zero 2 W",
-    "neuigkeiten": "### Behoben\n\n- Die Tafel verbindet sich wieder von selbst mit deinem WLAN, auch wenn der Router die Anmeldung einmal abgebrochen hat.\n- Ein gerade eingerichtetes WLAN bleibt gespeichert, auch wenn gleich danach der Stecker gezogen wird.",
-    "paket": "https://github.com/Simonk112/zettelfrei-tafel-updates/releases/download/v0.4.2/zettelfrei-tafel-pi-zero-2w-0.4.2.tar.gz",
-    "sha256": "85eeb13e9063ec6c26d00b4263f02f1d8ad9a1baf52cad032487c383e7a889fb",
-    "version": "0.4.2"
+    "neuigkeiten": "### Neu\n\n- Punkteblock: ein Blatt für alles, was kein eigenes Spiel auf der Tafel hat. Namen drauf, Runde für Runde Punkte\n  eintippen, die Tafel zählt zusammen. Du findest ihn auf der Startseite unter „Für alles andere“.\n- Du kannst gleich beim Eintippen rechnen, zum Beispiel 12 + 5. Im Menü ⋯ gibt es dazu Mal, Geteilt und Klammern.\n  Tippe in die Rechnung, um mittendrin etwas zu ändern.\n- Bis zu 20 Namen passen auf einen Block, auch solche, die nicht in deiner Spielerliste stehen.\n- Punkteblöcke zählen nicht in der Statistik.\n\n### Geändert\n\n- Auf der Startseite steht nicht mehr „Weitere Spiele folgen.“",
+    "paket": "https://github.com/Simonk112/zettelfrei-tafel-updates/releases/download/v0.5.0/zettelfrei-tafel-pi-zero-2w-0.5.0.tar.gz",
+    "sha256": "ecc6a3e877884c82dbccad806391dbedc767fa9e621402a9bf5d63ace04e3e61",
+    "version": "0.5.0"
   }
 }
